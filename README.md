@@ -1,26 +1,22 @@
 # Quantum-FoodTech-VQE-Antioxidant-Simulator
 
-A hybrid quantum-classical **Variational Quantum Eigensolver (VQE)** simulation predicting the ground-state electronic energy and radical-scavenging stability of **Ascorbic Acid (Vitamin C)** — the food industry's primary natural antioxidant preservative.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ashura1410/Quantum-FoodTech-VQE-Antioxidant-Simulator/blob/main/Quantum_FoodTech_VQE_Antioxidant_Simulator.ipynb)
 
-## Key Features
-* **Jordan-Wigner Mapped 4-Qubit Hamiltonian:** Models electron-electron repulsion and orbital hopping integrals of the enediol active site (`-C(OH)=C(OH)-`) using Qiskit `SparsePauliOp`.
-* **UCCSD-Inspired Ansatz & COBYLA Optimization:** Uses a parameterized quantum circuit optimized classically via SciPy.
-* **Chemical Accuracy Benchmarking:** Compares VQE ground-state energy against the exact classical Full Configuration Interaction (FCI) limit.
-* **3D Interactive Dashboard:** Dual-panel dark-mode Plotly visualization showing the 3D enediol molecular core and real-time VQE convergence curve.
+A hybrid quantum-classical **Variational Quantum Eigensolver (VQE)** benchmarking notebook exploring a 4-qubit effective Hamiltonian inspired by the enediol active site of **Ascorbic Acid (Vitamin C)**.
 
-## Results
-* **Exact Classical FCI Energy:** `-2.840741 Hartree`
-* **VQE Quantum Ground Energy:** `-2.827689 Hartree`
-* **Chemical Accuracy Error:** `13.051 mHa`
+> **Scope Note:** Uses a parametric surrogate 4-qubit Hamiltonian (not ab-initio PySCF/Qiskit-Nature integrals) to benchmark optimizer convergence, warm-started PES scans, and shot-based depolarizing noise.
 
-### 3D Ascorbic Acid & VQE Convergence Dashboard
+## Results & Visuals
+
+### 3D Ascorbic Acid Enediol & VQE Convergence
 ![3D Ascorbic Acid & VQE Dashboard](newplot.png)
 
-### VQE Optimization Output & Metrics
+### Secondary Plot (`newplot (1).png`)
+![VQE Secondary Plot](newplot%20%281%29.png)
+
+### Initial VQE Output & Metrics
 ![VQE Output Metrics](Screenshot%202026-12-24%20004927.png)
 
-## Tech Stack
-* Python • Qiskit • Qiskit Aer • SciPy • NumPy • Plotly (3D)
+### Updated Benchmark Output
+![Updated VQE Benchmark Output](Screenshot%202026-12-24%20011313.png)
 
-## How to Run
-Open `Quantum_FoodTech_VQE-Antioxidant_Simulator.ipynb` directly in Google Colab and run all cells.
